@@ -11,8 +11,6 @@
 
 </div>
 
-> Kode sumber lengkap berada di folder [`kasir-anjania/`](kasir-anjania). Seluruh dokumentasi di bawah ini ditampilkan langsung pada halaman utama repositori.
-
 ---
 
 ## Daftar Isi
@@ -109,7 +107,7 @@ Pastikan perangkat sudah terpasang:
 
 ```bash
 git clone https://github.com/niauuu/Kasir.git
-cd Kasir/kasir-anjania
+cd Kasir
 ```
 
 ### 2. Install dependency PHP
@@ -212,7 +210,7 @@ Halaman akan otomatis diarahkan ke halaman login, kemudian ke dashboard setelah 
 ## Struktur Proyek
 
 ```text
-kasir-anjania/
+Kasir/
 ├── app/
 │   ├── Http/
 │   │   ├── Controllers/
