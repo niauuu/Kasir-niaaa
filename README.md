@@ -1,395 +1,66 @@
-<div align="center">
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-# Kasir Anjania
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-**Aplikasi sistem kasir (Point of Sale) berbasis Laravel untuk mengelola produk, kategori, transaksi, dan laporan penjualan dalam satu dashboard.**
+## About Laravel
 
-[![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
-[![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)](https://www.php.net)
-[![AdminLTE](https://img.shields.io/badge/AdminLTE-3.2-3C8DBC)](https://adminlte.io)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](#lisensi)
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-</div>
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
----
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-## Daftar Isi
+## Learning Laravel
 
-- [Tentang Aplikasi](#tentang-aplikasi)
-- [Fitur](#fitur)
-- [Teknologi yang Digunakan](#teknologi-yang-digunakan)
-- [Kebutuhan Sistem](#kebutuhan-sistem)
-- [Instalasi](#instalasi)
-- [Akun Default](#akun-default)
-- [Menjalankan Aplikasi](#menjalankan-aplikasi)
-- [Struktur Proyek](#struktur-proyek)
-- [Alur Penggunaan](#alur-penggunaan)
-- [Skema Database](#skema-database)
-- [Daftar Route](#daftar-route)
-- [Tema dan Tampilan](#tema-dan-tampilan)
-- [Catatan Keamanan](#catatan-keamanan)
-- [Lisensi](#lisensi)
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
 
----
+You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
 
-## Tentang Aplikasi
+If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-**Kasir Anjania** adalah aplikasi kasir modern untuk kebutuhan toko, kafe, warung, maupun usaha ritel. Aplikasi ini dibangun dengan **Laravel 11** dan **AdminLTE 3** dengan tampilan bertema *Soft Glam Purple* yang mendukung **mode terang dan gelap**.
+## Laravel Sponsors
 
-Aplikasi memiliki dua peran pengguna, yaitu **Admin** dan **Kasir**, sehingga hak akses dapat dipisahkan dengan jelas. Setiap transaksi otomatis mengurangi stok produk, menghasilkan struk yang dapat dicetak, dan menyimpan riwayat penjualan untuk kebutuhan laporan.
+We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
----
+### Premium Partners
 
-## Fitur
+- **[Vehikl](https://vehikl.com/)**
+- **[Tighten Co.](https://tighten.co)**
+- **[WebReinvent](https://webreinvent.com/)**
+- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
+- **[64 Robots](https://64robots.com)**
+- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
+- **[Cyber-Duck](https://cyber-duck.co.uk)**
+- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
+- **[Jump24](https://jump24.co.uk)**
+- **[Redberry](https://redberry.international/laravel/)**
+- **[Active Logic](https://activelogic.com)**
+- **[byte5](https://byte5.de)**
+- **[OP.GG](https://op.gg)**
 
-### Untuk Admin
+## Contributing
 
-| Fitur | Keterangan |
-| --- | --- |
-| Dashboard | Ringkasan total produk, pendapatan hari ini, transaksi hari ini, dan pendapatan bulan ini |
-| Manajemen User | Tambah, ubah, dan hapus akun pengguna beserta role-nya |
-| Manajemen Kategori | CRUD kategori produk |
-| Manajemen Produk | CRUD produk, upload gambar, dan pantau stok |
-| Tambah Stok | Penambahan stok produk tanpa mengubah data lain |
-| Monitoring Stok | Peringatan produk stok menipis dan produk habis |
-| Produk Terlaris | Daftar 5 produk terlaris berdasarkan jumlah terjual |
-| Kelola Transaksi | Lihat, edit, cetak struk, dan hapus transaksi |
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-### Untuk Kasir
+## Code of Conduct
 
-| Fitur | Keterangan |
-| --- | --- |
-| Dashboard | Ringkasan aktivitas penjualan harian dan bulanan |
-| Buat Transaksi | Pencarian produk, keranjang belanja, hitung total otomatis |
-| Pembayaran | Input uang bayar dan perhitungan kembalian otomatis |
-| Cetak Struk | Struk transaksi siap cetak (optimasi `@media print`) |
-| Riwayat Transaksi | Melihat detail transaksi yang pernah dibuat |
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-### Fitur Umum
+## Security Vulnerabilities
 
-- Autentikasi login dengan email dan password
-- Otorisasi berbasis role (`admin` dan `kasir`)
-- Mode gelap / terang yang tersimpan di `localStorage`
-- Pagination pada data produk, kategori, dan transaksi
-- Pengembalian stok otomatis saat transaksi dihapus
-- Tampilan responsif berbasis AdminLTE 3
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
----
+## License
 
-## Teknologi yang Digunakan
-
-| Kategori | Teknologi |
-| --- | --- |
-| Framework | Laravel 11 |
-| Bahasa | PHP 8.2+ |
-| Database | SQLite (default), MySQL/MariaDB (opsional) |
-| Frontend | Blade, AdminLTE 3, Bootstrap 4 |
-| Ikon & Font | Font Awesome 5, Google Fonts (Inter) |
-| Build Tool | Vite, NPM, Tailwind CSS |
-| Library Tambahan | realrashid/sweet-alert |
-
----
-
-## Kebutuhan Sistem
-
-Pastikan perangkat sudah terpasang:
-
-- **PHP** >= 8.2 dengan ekstensi umum Laravel (`pdo`, `mbstring`, `openssl`, `tokenizer`, `xml`, `ctype`, `json`, `bcmath`, `fileinfo`)
-- **Composer** >= 2.x
-- **Node.js** >= 18 dan **NPM** (opsional, untuk build asset)
-- **Git**
-
----
-
-## Instalasi
-
-### 1. Clone repositori
-
-```bash
-git clone https://github.com/niauuu/Kasir.git
-cd Kasir
-```
-
-### 2. Install dependency PHP
-
-```bash
-composer install
-```
-
-### 3. Salin file environment
-
-```bash
-cp .env.example .env
-```
-
-### 4. Generate application key
-
-```bash
-php artisan key:generate
-```
-
-### 5. Siapkan database
-
-Aplikasi menggunakan **SQLite** secara default. Buat file database jika belum ada:
-
-```bash
-touch database/database.sqlite
-```
-
-Jika ingin memakai MySQL, ubah konfigurasi berikut pada `.env`:
-
-```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=kasir_anjania
-DB_USERNAME=root
-DB_PASSWORD=
-```
-
-### 6. Jalankan migrasi
-
-```bash
-php artisan migrate
-```
-
-### 7. Isi data user default
-
-```bash
-php artisan db:seed --class=UserSeeder
-```
-
-### 8. Buat symbolic link storage (untuk gambar produk)
-
-```bash
-php artisan storage:link
-```
-
-### 9. Build asset (opsional)
-
-Asset AdminLTE sudah tersedia di `public/vendor/admin`, sehingga langkah ini opsional:
-
-```bash
-npm install
-npm run build
-```
-
----
-
-## Akun Default
-
-Setelah menjalankan `UserSeeder`, tersedia akun berikut:
-
-| Role | Email | Password |
-| --- | --- | --- |
-| Admin | `admin@kasirpintar.test` | `password123` |
-| Kasir | `kasir@kasirpintar.test` | `kasir123` |
-
-> **Penting:** Segera ubah password default melalui menu **Manajemen User** setelah aplikasi digunakan.
-
----
-
-## Menjalankan Aplikasi
-
-Jalankan development server Laravel:
-
-```bash
-php artisan serve
-```
-
-Buka browser pada alamat:
-
-```text
-http://127.0.0.1:8000
-```
-
-Halaman akan otomatis diarahkan ke halaman login, kemudian ke dashboard setelah berhasil masuk.
-
----
-
-## Struktur Proyek
-
-```text
-Kasir/
-├── app/
-│   ├── Http/
-│   │   ├── Controllers/
-│   │   │   ├── AdminAuthController.php
-│   │   │   ├── AdminDashboardController.php
-│   │   │   ├── AdminKategoriController.php
-│   │   │   ├── AdminProdukController.php
-│   │   │   ├── AdminTransaksiController.php
-│   │   │   ├── AdminUserController.php
-│   │   │   └── Controller.php
-│   │   └── Middleware/
-│   │       └── EnsureRole.php
-│   ├── Models/
-│   │   ├── Kategori.php
-│   │   ├── Produk.php
-│   │   ├── Transaksi.php
-│   │   ├── TransaksiDetail.php
-│   │   └── User.php
-│   └── Providers/
-│       └── AppServiceProvider.php
-├── bootstrap/
-│   └── app.php
-├── config/                  # Konfigurasi Laravel
-├── database/
-│   ├── factories/
-│   ├── migrations/
-│   └── seeders/
-│       ├── DatabaseSeeder.php
-│       └── UserSeeder.php
-├── public/
-│   ├── assets/
-│   │   ├── css/theme.css    # Tema Soft Glam Purple
-│   │   └── js/theme.js      # Toggle mode gelap/terang
-│   ├── vendor/admin/        # Asset AdminLTE 3
-│   └── index.php
-├── resources/
-│   ├── css/
-│   ├── js/
-│   └── views/
-│       ├── admin/
-│       │   ├── auth/login.blade.php
-│       │   ├── dashboard/index.blade.php
-│       │   ├── kategori/
-│       │   ├── layouts/
-│       │   ├── produk/
-│       │   ├── transaksi/
-│       │   └── user/
-│       ├── template.blade.php
-│       └── welcome.blade.php
-├── routes/
-│   ├── console.php
-│   ├── web.php
-│   └── index.blade.php
-├── storage/
-├── tests/
-├── .env.example
-├── artisan
-├── composer.json
-├── package.json
-└── README.md
-```
-
----
-
-## Alur Penggunaan
-
-### Admin
-
-1. Login menggunakan akun admin.
-2. Tambahkan **kategori** terlebih dahulu.
-3. Tambahkan **produk** dan tentukan kategori, harga, stok, serta gambar.
-4. Buat akun **kasir** melalui menu **Manajemen User** bila diperlukan.
-5. Pantau penjualan dan stok melalui **Dashboard** dan **Manajemen Produk**.
-
-### Kasir
-
-1. Login menggunakan akun kasir.
-2. Buka menu **Kelola Transaksi** lalu pilih **Buat Transaksi**.
-3. Cari produk, masukkan jumlah, dan masukkan nama pembeli.
-4. Isi uang bayar, lalu simpan transaksi.
-5. Struk otomatis ditampilkan dan dapat dicetak melalui tombol **Cetak Struk**.
-
----
-
-## Skema Database
-
-### Tabel Utama
-
-| Tabel | Deskripsi |
-| --- | --- |
-| `users` | Data pengguna beserta kolom `role` (`admin`/`kasir`) |
-| `kategoris` | Data kategori produk |
-| `produks` | Data produk, relasi ke `kategoris`, stok, harga, gambar |
-| `transaksis` | Header transaksi (kasir, pembeli, total, uang bayar, kembalian) |
-| `transaksi_details` | Detail item transaksi (produk, qty, harga, subtotal) |
-
-### Relasi
-
-```text
-Kategori  1 ──── N  Produk
-User      1 ──── N  Transaksi
-Transaksi 1 ──── N  TransaksiDetail
-Produk    1 ──── N  TransaksiDetail
-```
-
-- Menghapus transaksi akan mengembalikan stok produk secara otomatis.
-- Harga dan subtotal pada detail transaksi disimpan sebagai *snapshot* saat transaksi terjadi.
-- Perubahan stok produk hanya melalui transaksi atau fitur **Tambah Stok**.
-
----
-
-## Daftar Route
-
-### Autentikasi
-
-| Method | URI | Nama | Keterangan |
-| --- | --- | --- | --- |
-| GET | `/` | - | Redirect ke dashboard |
-| GET | `/login` | `login` | Halaman login |
-| POST | `/login` | `login.action` | Proses login |
-| POST | `/logout` | `logout` | Proses logout |
-
-### Admin (butuh login)
-
-| Method | URI | Keterangan |
-| --- | --- | --- |
-| GET | `/admin/dashboard` | Dashboard |
-| Resource | `/admin/kategori` | CRUD kategori (khusus admin) |
-| Resource | `/admin/produk` | CRUD produk (khusus admin) |
-| POST | `/admin/produk/{produk}/tambah-stok` | Tambah stok produk |
-| Resource | `/admin/user` | CRUD user (khusus admin) |
-| GET | `/admin/transaksi` | Daftar transaksi |
-| GET | `/admin/transaksi/create` | Form transaksi baru |
-| POST | `/admin/transaksi` | Simpan transaksi |
-| GET | `/admin/transaksi/{transaksi}/struk` | Cetak struk |
-| GET | `/admin/transaksi/{transaksi}/edit` | Edit transaksi |
-| PUT | `/admin/transaksi/{transaksi}` | Update transaksi |
-| GET | `/admin/transaksi/{transaksi}` | Detail transaksi |
-| DELETE | `/admin/transaksi/{transaksi}` | Hapus transaksi |
-
----
-
-## Tema dan Tampilan
-
-Aplikasi menggunakan dua lapisan tampilan:
-
-1. **AdminLTE 3** sebagai kerangka utama (`public/vendor/admin`).
-2. **`public/assets/css/theme.css`** sebagai *override layer* bertema **Soft Glam Purple**.
-
-Fitur tema:
-
-- Palet warna ungu lembut yang konsisten
-- Dukungan **mode gelap** melalui class `dark` pada elemen `<html>`
-- Preferensi tema disimpan pada `localStorage` dengan kunci `kp-theme`
-- Ikon toggle berubah otomatis antara bulan dan matahari
-
----
-
-## Catatan Keamanan
-
-- Password disimpan menggunakan `Hash` bawaan Laravel.
-- Semua form dilindungi CSRF token (`@csrf`).
-- Middleware `role` membatasi akses menu admin hanya untuk role `admin`.
-- Validasi input diterapkan pada seluruh controller (produk, kategori, user, dan transaksi).
-- Segera ganti kredensial default sebelum digunakan di lingkungan produksi.
-- Atur `APP_DEBUG=false` dan `APP_ENV=production` saat deploy.
-
----
-
-## Lisensi
-
-Proyek ini dirilis di bawah lisensi **MIT**. Anda bebas menggunakan, memodifikasi, dan mendistribusikan ulang dengan tetap mencantumkan lisensi aslinya.
-
----
-
-<div align="center">
-
-Dibuat untuk memudahkan pengelolaan kasir dan penjualan.
-
-**Kasir Anjania** &middot; Sistem Kasir &amp; Point of Sale
-
-</div>
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
